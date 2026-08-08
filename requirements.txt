@@ -1,0 +1,6 @@
+# Ginko Cover Service - dependencias
+# Para RVC local (ultimate-rvc), instala según su guía.
+# Aquí las básicas para el servidor:
+
+requests>=2.31.0
+yt-dlp>=2024.1.1
